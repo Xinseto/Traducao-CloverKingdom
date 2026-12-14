@@ -1,0 +1,56 @@
+name: Build and Publish Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Package CloverKingdomRebirth-PTBR.zip
+        run: |
+          python3 - << 'EOF'
+          import os, zipfile
+
+          pack_dir = "CloverKingdomRebirth-PTBR"
+          zip_path = "CloverKingdomRebirth-PTBR.zip"
+          if os.path.exists(zip_path):
+              os.remove(zip_path)
+
+          entries = []
+          for dp, dn, fns in os.walk(pack_dir):
+              dn.sort()
+              for fn in sorted(fns):
+                  full = os.path.join(dp, fn)
+                  arcname = os.path.relpath(full, pack_dir).replace("\\", "/")
+                  entries.append((full, arcname))
+          entries.sort(key=lambda x: (x[1].count("/"), x[1]))
+
+          with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+              for full, arcname in entries:
+                  zf.write(full, arcname)
+
+          with zipfile.ZipFile(zip_path, "r") as zf:
+              assert zf.testzip() is None
+              assert "pack.mcmeta" in zf.namelist()
+          print(f"Packaged {zip_path} ({len(entries)} files)")
+          EOF
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: CloverKingdomRebirth-PTBR.zip
+          generate_release_notes: true
