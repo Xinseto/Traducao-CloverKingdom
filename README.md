@@ -1,6 +1,13 @@
 # Clover Kingdom: Rebirth — Tradução PT-BR
 
-Resource Pack de tradução para Português do Brasil do mod **Clover Kingdom: Rebirth** (Black Clover) para **Minecraft Java 26.2 / NeoForge**.
+Resource Pack de tradução para Português do Brasil do mod **Clover Kingdom: Rebirth v1.0.2** (Black Clover) para **Minecraft Java 26.2 / NeoForge**.
+
+## Compatibilidade
+
+| Release | Versão do Mod | Minecraft / Loader | Observação |
+| --- | --- | --- | --- |
+| **v1.0.1** (recomendada) | **Clover Kingdom: Rebirth 1.0.2** | `26.2` (NeoForge) | Sem acentos (compatível com fontes ASCII/bitmap do mod) |
+| **v1.0.0** | **Clover Kingdom: Rebirth 1.0.2** | `26.2` (NeoForge) | Com acentuação PT-BR integral |
 
 - 7.234 chaves traduzidas em 9 namespaces (`blockclover`, `blockclover_combat`, `blockclover_loot`, `blockclover_npc`, `blockclover_quests`, `blockclover_questui`, `blockclover_road`, `blockclover_road_items`, `blockclover_skilltree`).
 - Terminologia alinhada à dublagem/legendas brasileiras de Black Clover (Rei Mago, Grimório, Antimagia, Touros Negros, etc.).

@@ -3,6 +3,7 @@
 Todas as versões notáveis deste Resource Pack de tradução PT-BR para **Clover Kingdom: Rebirth** (Minecraft 26.2 / NeoForge) são documentadas aqui.
 
 ## [v1.0.1] - 2026-12-14
+**Compatível com:** Clover Kingdom: Rebirth `1.0.2` (Minecraft `26.2` / NeoForge)
 
 ### Corrigido
 - Removidos acentos e diacríticos dos valores traduzidos nos 9 arquivos `pt_br.json` via `strip_accents.py`, pois as fontes bitmap customizadas do mod suportam apenas ASCII e exibiam `?` no lugar de letras acentuadas (ex.: `Grim?rio`, `Est?gio`).
@@ -10,6 +11,7 @@ Todas as versões notáveis deste Resource Pack de tradução PT-BR para **Clove
 - Gerado `CloverKingdomRebirth-PTBR.zip` atualizado (formato 88, Minecraft 26.2).
 
 ## [v1.0.0] - 2026-12-14
+**Compatível com:** Clover Kingdom: Rebirth `1.0.2` (Minecraft `26.2` / NeoForge)
 
 ### Adicionado
 - Estrutura inicial do Resource Pack (`pack.mcmeta` formato 88 para Minecraft 26.2 e `pack.png`).
