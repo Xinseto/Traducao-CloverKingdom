@@ -49,8 +49,22 @@ jobs:
           print(f"Packaged {zip_path} ({len(entries)} files)")
           EOF
 
+      - name: Read mod version from pack.mcmeta
+        id: meta
+        run: |
+          python3 - << 'EOF'
+          import json, os
+          desc = json.load(open("CloverKingdomRebirth-PTBR/pack.mcmeta", encoding="utf-8"))["pack"]["description"]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"pack_desc={desc}\n")
+          EOF
+
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           files: CloverKingdomRebirth-PTBR.zip
+          body: |
+            **Compatibilidade:** ${{ steps.meta.outputs.pack_desc }}
+
+            Veja o [CHANGELOG.md](CHANGELOG.md) para detalhes desta versão.
           generate_release_notes: true
