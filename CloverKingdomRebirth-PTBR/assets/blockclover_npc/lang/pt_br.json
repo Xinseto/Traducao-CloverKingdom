@@ -1,10 +1,10 @@
 {
-  "entity.blockclover.person": "Aldeão de Hage",
+  "entity.blockclover.person": "Aldeao de Hage",
   "entity.blockclover.boar": "Javali selvagem",
   "entity.blockclover.wolf": "Lobo selvagem",
   "blockclover.fighter.boar_matriarch": "Javali-Navalha Esquecido",
   "blockclover.fighter.bandit": "Bandido",
-  "blockclover.fighter.bandit_leader": "Líder dos bandidos",
+  "blockclover.fighter.bandit_leader": "Lider dos bandidos",
   "blockclover.fighter.chain_bandit": "Revchi Salik",
   "blockclover.fighter.fighter_asta": "Asta",
   "blockclover.fighter.fighter_yuno": "Yuno",
@@ -12,10 +12,10 @@
   "blockclover.fighter.hage_camp_gale": "Conjurador de Rajadas do Acampamento",
   "blockclover.fighter.hage_fence_prowler": "Espreitador da Cerca",
   "blockclover.fighter.hage_ridge_wolf": "Lobo da Crista",
-  "blockclover.fighter.hage_rush_matriarch": "Javali-Navalha do Crânio do Demônio",
+  "blockclover.fighter.hage_rush_matriarch": "Javali-Navalha do Cranio do Demonio",
   "blockclover.fighter.hage_den_bobcat": "Lince das Costelas Profundas",
   "blockclover.command.npc.spawned": "%s gerado",
-  "blockclover.command.npc.unknown": "Ninguém se chama %s",
-  "blockclover.command.npc.failed": "Não foi possível posicionar %s aqui",
+  "blockclover.command.npc.unknown": "Ninguem se chama %s",
+  "blockclover.command.npc.failed": "Nao foi possivel posicionar %s aqui",
   "blockclover.fighter.hage_stronghold_boss": "Garrick Calder"
 }
