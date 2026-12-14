@@ -1,0 +1,14 @@
+# Conteúdo do mod original (All Rights Reserved) — não redistribuir
+Mod/
+_extracted/
+*.jar
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
