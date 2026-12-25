@@ -18,23 +18,28 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent
-EXTRACTED_DIR = ROOT / "_extracted"
+EXTRACTED_DIR = ROOT / "_extracted_new" if (ROOT / "_extracted_new").exists() else ROOT / "_extracted"
 PACK_DIR = ROOT / "CloverKingdomRebirth-PTBR"
 
 NAMESPACES = [
     "blockclover",
+    "blockclover_christmas",
     "blockclover_combat",
+    "blockclover_entrance",
     "blockclover_loot",
     "blockclover_npc",
     "blockclover_quests",
     "blockclover_questui",
     "blockclover_road",
+    "blockclover_road_expansion",
     "blockclover_road_items",
+    "blockclover_road_receipt",
     "blockclover_skilltree",
 ]
 
@@ -483,6 +488,10 @@ def main() -> int:
                 if re.search(en_pat, en_v) and not re.search(pt_pat, pt_lower):
                     ns_gloss_errs += 1
                     errors.append(f"[{ns}] {k}: Glossário obrigatório violado ({desc}) | EN={en_v!r} | PT={pt_v!r}")
+
+            # Checagem de ausência de acentos/diacríticos (fontes bitmap ASCII do mod)
+            if any(unicodedata.category(ch) == "Mn" for ch in unicodedata.normalize("NFD", pt_v)) or "º" in pt_v or "ª" in pt_v:
+                errors.append(f"[{ns}] {k}: caractere acentuado/diacrítico encontrado -> {pt_v!r}")
 
             # Alerta de estouro de UI (>160% para rótulos curtos de interface)
             if any(m in k for m in UI_KEY_MARKERS) and 3 <= len(en_v) <= 30:
