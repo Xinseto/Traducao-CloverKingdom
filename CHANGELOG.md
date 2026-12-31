@@ -2,6 +2,28 @@
 
 Todas as versões notáveis deste Resource Pack de tradução PT-BR para **Clover Kingdom: Rebirth** (Minecraft 26.2 / NeoForge) são documentadas aqui.
 
+## [v1.2.0] - 2026-12-31
+**Compatível com:** Clover Kingdom: Rebirth `1.10.0` (Minecraft `26.2` / NeoForge)
+
+### Adicionado
+- Tradução completa de **38 novos namespaces** introduzidos na `1.10.0`:
+  - **Vila de Saussy (`blockclover_saussy`):** 489 chaves.
+  - **Arco da Masmorra (`blockclover_dungeon`, `blockclover_dungeon_pages`, `blockclover_dungeon_skills`):** 997 chaves.
+  - **Invasão da Capital Real (`blockclover_capital`, `blockclover_capital_dungeons`, `blockclover_capital_pages`, `blockclover_capital_road`, `blockclover_capital_skills`):** 1.462 chaves.
+  - **Habilidades e Páginas dos Esquadrões (`blockclover_squad_pages`, `blockclover_squad_skills`, `cotton_chapter`):** 986 chaves.
+  - **Arco de Nean / Caverna de Neve / Olho do Sol da Meia-Noite e Licht (`blockclover_snow`, `blockclover_snow_after`, `blockclover_snow_encounters`, `blockclover_snow_eye`, `blockclover_snow_licht`, `blockclover_snow_pages`, `blockclover_snow_road`, `blockclover_snow_scenes`, `blockclover_snow_skills`, `blockclover_snow_support`):** 1.498 chaves.
+  - **Legendas sonoras (`*_sounds` — 16 novos namespaces):** 123 chaves.
+- **+6.994 chaves novas** traduzidas no total (incluindo +888 em `blockclover`, +188 em `blockclover_combat`, +178 em `blockclover_loot`, +146 em `blockclover_road_items`, +30 em `blockclover_npc`, +3 em `blockclover_quests`, +2 em `blockclover_questui`, +1 em `blockclover_road_expansion` e +1 em `blockclover_road_receipt`), elevando o total para **19.193 chaves** em **51 namespaces**.
+- Descoberta dinâmica de todos os namespaces em `validate_translation.py`.
+
+### Alterado
+- Atualizadas **27 chaves modificadas** no original em inglês (`blockclover`: 11, `blockclover_quests`: 13, `blockclover_entrance`: 2, `blockclover_road`: 1), preservando integralmente as **12.172 chaves inalteradas** já revisadas.
+- Aplicada normalização sem acentos (`strip_accents.py`) em todos os novos textos (fontes bitmap do mod na `1.10.0` permanecem apenas ASCII).
+- Atualizado `pack.mcmeta` para `Clover Kingdom: Rebirth 1.10.0 (MC 26.2)` (formato `88`) e regerado `CloverKingdomRebirth-PTBR.zip`.
+
+### Removido
+- Removidas **28 chaves obsoletas** que deixaram de existir na `1.10.0` (`blockclover`: 7, `blockclover_quests`: 21).
+
 ## [v1.1.0] - 2026-12-24
 **Compatível com:** Clover Kingdom: Rebirth `1.2.0` (Minecraft `26.2` / NeoForge)
 
