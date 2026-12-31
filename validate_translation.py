@@ -27,21 +27,17 @@ ROOT = Path(__file__).resolve().parent
 EXTRACTED_DIR = ROOT / "_extracted_new" if (ROOT / "_extracted_new").exists() else ROOT / "_extracted"
 PACK_DIR = ROOT / "CloverKingdomRebirth-PTBR"
 
-NAMESPACES = [
-    "blockclover",
-    "blockclover_christmas",
-    "blockclover_combat",
-    "blockclover_entrance",
-    "blockclover_loot",
-    "blockclover_npc",
-    "blockclover_quests",
-    "blockclover_questui",
-    "blockclover_road",
-    "blockclover_road_expansion",
-    "blockclover_road_items",
-    "blockclover_road_receipt",
-    "blockclover_skilltree",
-]
+def discover_namespaces() -> list[str]:
+    assets_dir = EXTRACTED_DIR / "assets"
+    if not assets_dir.is_dir():
+        return []
+    return sorted(
+        p.name for p in assets_dir.iterdir()
+        if p.is_dir() and (p / "lang" / "en_us.json").is_file()
+    )
+
+
+NAMESPACES = discover_namespaces()
 
 # Placeholders Java/Minecraft String.format reais (excluindo % literais seguidos de espaço + palavra)
 FORMAT_SPEC_RE = re.compile(r"%(?:(\d+)\$)?([+#0,( -]*)(\d*)(?:\.(\d+))?([sdfFeEgGoxXcbBhHaAtTn%])")
@@ -267,9 +263,8 @@ def extract_placeholders(text: str) -> tuple[list[tuple[int | None, str]], int]:
             m = FORMAT_SPEC_RE.match(text, i)
             if m:
                 pos_str, flags, width, prec, conv = m.groups()
-                # Se flag for apenas espaço e não houver índice/largura/precisão e a conversão não for % nem s/d/f num contexto printf real,
-                # verifica padrão '25% of' / '15% HP' (precedido por dígito)
-                if i > 0 and text[i - 1].isdigit() and " " in flags and pos_str is None and not width and not prec:
+                # Ignora % literal precedido por dígito (ex.: '25% more', '50%, and', '15% (7.5%'), exceto '%%' (ex.: '1%%')
+                if i > 0 and text[i - 1].isdigit() and text[i + 1 : i + 2] != "%":
                     i += 1
                     continue
                 if conv == "%":
