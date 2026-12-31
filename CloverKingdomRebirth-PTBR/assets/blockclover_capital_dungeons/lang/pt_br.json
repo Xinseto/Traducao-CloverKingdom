@@ -1,0 +1,23 @@
+{
+  "relic.blockclover.dungeon.road_d13_dry_cistern": "A Cisterna Seca",
+  "relic.blockclover.dungeon.road_d13_dry_cistern.hint": "Limpe cada terraco para baixar a agua. No fundo, o restante escoa quando Odo Brack cai abaixo da metade da vida.",
+  "relic.blockclover.dungeon.road_d13_dry_cistern.reward": "Frasco da Cisterna na sua primeira conclusao",
+  "relic.blockclover.dungeon.road_d13_dry_cistern.where": "Sob a casa do poco de cobre na estrada da capital",
+  "relic.blockclover.dungeon.road_d14_candle_crypt": "A Cripta das Velas",
+  "relic.blockclover.dungeon.road_d14_candle_crypt.hint": "As velas se apagam atras de voce. Cada ladrao no Salao das Velas se ergue uma vez em cera, a menos que voce acerte Tilda Tallow logo antes de o ladrao cair. Ambas as recompensas sao suas na sua primeira conclusao.",
+  "relic.blockclover.dungeon.road_d14_candle_crypt.reward": "Anel de Selo de Cera e A Guarda Marcha",
+  "relic.blockclover.dungeon.road_d14_candle_crypt.where": "Sob a capela apos o cemiterio dos cavaleiros",
+  "blockclover.prelude.enemy.capital_odo_brack": "Odo Brack, Zelador da Cisterna",
+  "blockclover.prelude.enemy.capital_tilda_tallow": "Tilda Tallow, Zeladora das Velas",
+  "blockclover.fighter.capital_cistern_smuggler": "Contrabandista da Cisterna",
+  "blockclover.fighter.capital_cistern_hoister": "Icador da Cisterna",
+  "blockclover.fighter.capital_cistern_watermage": "Mago de Agua da Cisterna",
+  "blockclover.fighter.capital_cistern_warden": "Guardiao da Comporta",
+  "blockclover.fighter.capital_odo_brack": "Odo Brack, Zelador da Cisterna",
+  "blockclover.fighter.capital_crypt_waxhand": "Mao-de-Cera da Cripta",
+  "blockclover.fighter.capital_crypt_taper": "Cirio de Sebo",
+  "blockclover.fighter.capital_crypt_porter": "Carregador da Cripta",
+  "blockclover.fighter.capital_crypt_wax_helper": "Ladrao de Nichos",
+  "blockclover.fighter.capital_crypt_wax_risen": "Ladrao Revestido de Cera",
+  "blockclover.fighter.capital_tilda_tallow": "Tilda Tallow, Zeladora das Velas"
+}
